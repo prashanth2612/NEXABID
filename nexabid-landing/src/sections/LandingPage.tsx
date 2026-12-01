@@ -12,7 +12,7 @@ const CATEGORIES = [
   { name:'Hardware & Metals',      img:'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=700&q=95&auto=format&fit=crop',    count:'290+' },
   { name:'Furniture & Wood',       img:'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=700&q=95&auto=format&fit=crop',    count:'150+' },
   { name:'Chemicals & Pharma',     img:'https://images.unsplash.com/photo-1582560475093-ba66accbc424?w=700&q=95&auto=format&fit=crop',    count:'120+' },
-  { name:'Plastics & Polymers',    img:'https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=700&q=95&auto=format&fit=crop',    count:'95+'  },
+  { name:'Plastics & Polymers',    img:'https://unsplash.com/photos/ai-artificial-intelligence-concept3d-renderingconceptual-image-lZqmEhe2if4?w=700&q=95&auto=format&fit=crop',    count:'95+'  },
   { name:'Paper & Packaging',      img:'https://images.unsplash.com/photo-1607469256872-49e26e5a6a5a?w=700&q=95&auto=format&fit=crop',    count:'110+' },
   { name:'Machining & CNC',        img:'https://images.unsplash.com/photo-1565793298595-6a879b1d9492?w=700&q=95&auto=format&fit=crop',    count:'230+' },
   { name:'Food Processing',        img:'https://images.unsplash.com/photo-1621955964441-c173e01c135b?w=700&q=95&auto=format&fit=crop',    count:'140+' },
